@@ -118,6 +118,14 @@ replay probe patches every namespace (platforms__mattermost,
 mattermost_platform, profile-scoped) and confirms the 404 → REST polling
 handoff, and the live gateway arms the fallback with zero native WS 404 loop
 lines after restart.
+
+v1.0.12: no runtime changes — advance the tested-against pin to
+a6d60eda2aa6d0bf59189a79647ca8e35600a141 (hermes-agent v0.23.6, the v0.23.x
+line) after re-testing against the new adapter. Verified green: 17/17 tests,
+the offline replay probe patches every namespace (platforms__mattermost,
+mattermost_platform, profile-scoped) and confirms the 404 → REST polling
+handoff, and the live gateway arms the fallback with zero native WS 404 loop
+lines after restart.
 """
 
 import asyncio

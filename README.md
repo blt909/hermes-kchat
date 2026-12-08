@@ -95,7 +95,7 @@ global home channel (each cron job targets its own channel via
 
 ## Compatibility
 
-Tested against Hermes Agent commit `bf0203a794a07aac3ff764972ab9087baa4e4f4e` (v0.22.5, October 2026). The patches are
+Tested against Hermes Agent commit `a6d60eda2aa6d0bf59189a79647ca8e35600a141` (v0.23.6, December 2026). The patches are
 fail-open, but the adapter's method names can change across versions — if a
 Hermes update changes the adapter, re-test.
 
